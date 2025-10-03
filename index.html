@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Page</title>
+<meta name="generator" content="WYSIWYG Web Builder 17 - https://www.wysiwygwebbuilder.com">
+<link href="Untitled1.css" rel="stylesheet">
+<link href="index.css" rel="stylesheet">
+<script src="jquery-3.6.0.min.js"></script>
+<script src="jquery-ui.min.js"></script>
+<script src="wwb17.min.js"></script>
+<script>
+$(document).ready(function()
+{
+   if (navigator.userAgent.indexOf('Safari') != -1 && navigator.userAgent.indexOf('Chrome') == -1) {$('#preloader').remove();}
+});
+$(window).on('load', function()
+{
+   $('#preloader').remove();
+});
+</script>
+</head>
+<body>
+<div id="wb_MediaPlayer1" style="position:absolute;left:0px;top:0px;width:100%;height:auto;z-index:1;">
+<video id="MediaPlayer1" preload="auto" playsinline>
+<source src="45.webm" type="video/webm">
+</video>
+</div>
+<div id="wb_Image3" style="position:absolute;left:0px;top:1806px;width:100%;height:auto;z-index:2;">
+<img src="layered-waves-haikei.svg" id="Image3" alt="" width="1080" height="200"></div>
+<div id="wb_Image4" style="position:absolute;left:0px;top:1972px;width:100%;height:auto;z-index:3;">
+<img src="images/1DRSAASHA.png" id="Image4" alt="" width="1080" height="5879"></div>
+<div id="Layer1" style="position:fixed;text-align:center;left:50%;margin-left:-540px;top:50%;margin-top:-540px;width:1080px;height:1080px;z-index:4;">
+<div id="Layer1_Container" style="width:1080px;position:relative;margin-left:auto;margin-right:auto;text-align:left;">
+<div id="wb_Image1" style="position:absolute;left:0px;top:0px;width:1080px;height:1080px;z-index:0;">
+<a href="#" onclick="PlayAudio('MediaPlayer1');ShowObjectWithEffect('wb_Image1', 0, 'dropdown', 800, 'easeOutQuint');return false;"><img src="images/cccc.png" id="Image1" alt="" width="1080" height="1080"></a></div>
+</div>
+</div>
+<div id="preloader"></div>
+</body>
+</html>
